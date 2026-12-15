@@ -1,3 +1,19 @@
+/*
+ * Problem: Contains Duplicate (LeetCode #217)
+ * Pattern: Arrays & Hashing (HashSet)
+ *
+ * Plain-English Logic:
+ * 1. Create an empty HashSet ("seen") to remember every number we walk past.
+ * 2. Loop through the array one number at a time.
+ * 3. Check if the current number is already inside "seen":
+ *    - If yes, a duplicate exists -> return true immediately.
+ *    - If no, add the number to "seen" and keep moving.
+ * 4. If the loop finishes without finding a match -> return false.
+ *
+ * Time Complexity: O(n) - We scan the array once, and HashSet lookup is O(1).
+ * Space Complexity: O(n) - In the worst case (all unique), we store all n numbers.
+ */
+
 package array_and_hashing;
 
 import java.util.HashSet;
